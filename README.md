@@ -6,10 +6,6 @@ This repository contains the COLR implementation built on NP-MiSR. The commands 
 
 Recommended compatible environment for the CUDA 11.3 build:
 
-PyTorch  2.1.2
-Python  3.10(ubuntu22.04)
-CUDA  11.8
-
 - Python 3.10(ubuntu22.04)
 - PyTorch 2.1.2 + CUDA 11.8
 - NumPy, SciPy, pandas, matplotlib, and tqdm
