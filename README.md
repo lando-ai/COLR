@@ -41,7 +41,8 @@ cd ..
 ## Full training and evaluation
 
 ```bash
-python basic/main.py --dataset retailrocket --grad_recalib_alpha 0.1 --tail_cov_protect_topn 8
+cd basic
+python main.py --dataset retailrocket --grad_recalib_alpha 0.1 --tail_cov_protect_topn 8
 ```
 
 
