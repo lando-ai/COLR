@@ -11,9 +11,9 @@ Recommended compatible environment for the CUDA 11.3 build:
 - NumPy, SciPy, pandas, matplotlib, and tqdm
 
 ```bash
-conda create -n colr python=3.9 -y
+conda create -n colr python=3.10 -y
 conda activate colr
-python -m pip install torch==1.11.0+cu113 --extra-index-url https://download.pytorch.org/whl/cu113
+python -m pip install torch==2.1.2+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
 python -m pip install "numpy<2" scipy pandas matplotlib tqdm
 ```
 
