@@ -1,0 +1,24 @@
+{
+  "project": "npmisr-baseline1029",
+  "project_root": "C:\\Users\\xingh\\Desktop\\papercoding\\npmisr-baseline1029",
+  "expected_files": {
+    "pretrain/datasets/retailrocket/train.txt": false,
+    "pretrain/datasets/retailrocket/test.txt": false,
+    "pretrain/datasets/retailrocket/all_train_seq.txt": false,
+    "basic/model.py": true,
+    "basic/main.py": true,
+    "pretrain/model.py": true,
+    "pretrain/main.py": true
+  },
+  "all_expected_files_present": false,
+  "checkpoints_found": [],
+  "code_hashes": {
+    "basic/build_graph.py": "5cf1a777cc0d8f23a2d04c994d9c38b51057fb84c1e8d6f8b1a6efab983a466c",
+    "pretrain/build_graph.py": "9c91592d2fa73ae604c9195639c96afe218263e99e215831b835f877e66b6b1e"
+  },
+  "status": "blocked_missing_data_or_checkpoint",
+  "notes": [
+    "Training frequency must be computed from the raw training sessions, not expanded next-item samples.",
+    "Do not compare embeddings across checkpoints unless the stage and item mapping are verified."
+  ]
+}
